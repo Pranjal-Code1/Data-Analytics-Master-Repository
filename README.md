@@ -45,6 +45,7 @@ Data-Analytics-Master-Repository/
 │   │   ├── README.md
 │   │   └── data_model_and_prep_notes.md  
 │   ├── 02-Analysis-Dashboards/
+│   │   └── pivots_and_charts_guide.md
 │   │   └── README.md
 │   ├── assets/
 │   │   ├── customers_cleaned_summary.png
