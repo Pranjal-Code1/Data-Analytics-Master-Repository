@@ -47,6 +47,8 @@ Data-Analytics-Master-Repository/
 │   ├── 02-Analysis-Dashboards/
 │   │   └── pivots_and_charts_guide.md
 │   │   └── README.md
+│   ├── 03-Project-1-Case-Study/
+│   │   └── README.md
 │   ├── assets/
 │   │   ├── customers_cleaned_summary.png
 │   │   └── pivottable_tier_summary.png
