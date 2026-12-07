@@ -69,6 +69,8 @@ Data-Analytics-Master-Repository/
 │   ├── Seaborn/
 │   └── Projects/
 │       └── 01-zomato-eda-analysis/
+├── assets/
+│   └── sheryians_data_analytics_certificate.png
 ├── .gitignore
 ├── README.md
 └── requirements.txt
