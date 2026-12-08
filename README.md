@@ -39,7 +39,7 @@ Data-Analytics-Master-Repository/
 │   │   └── NumPy-Projects/
 │   │       └── tic-tac-toe/
 │   └── Pandas/
-├── 04-SQL-Intelligence/
+├── 04-SQL-Intelligence/ 
 │   ├── 01-Basics/
 │   │   └── 01_filtering_and_aggregations.sql
 │   ├── 02-Joins-and-Subqueries/
