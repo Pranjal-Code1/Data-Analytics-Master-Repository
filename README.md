@@ -60,6 +60,7 @@ Data-Analytics-Master-Repository/
 │   │   └── README.md
 │   ├── assets/
 │   │   ├── customers_cleaned_summary.png
+│   │   ├── ipl_2025_team_dashboard.png
 │   │   └── pivottable_tier_summary.png
 │   └── README.md
 ├── 06-Power-BI-Prodigy/
