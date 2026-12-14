@@ -60,6 +60,7 @@ Data-Analytics-Master-Repository/
 │   │   └── README.md
 │   ├── assets/
 │   │   ├── customers_cleaned_summary.png
+│   │   ├── ipl_2025_player_dashboard.png
 │   │   ├── ipl_2025_team_dashboard.png
 │   │   └── pivottable_tier_summary.png
 │   └── README.md
