@@ -13,4 +13,4 @@ Analysis of workforce demographics, team win/loss performance, and player statis
 
 ## Visual Preview
 
-![Project 1 Dashboard Summary](../assets/project1_dashboard_summary.png)
+![Project 1 Dashboard Summary](../assets/pivottable_tier_summary.png)
