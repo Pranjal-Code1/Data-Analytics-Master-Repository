@@ -58,6 +58,8 @@ Data-Analytics-Master-Repository/
 │   │   └── README.md
 │   ├── 03-Project-1-Case-Study/
 │   │   └── README.md
+│   ├── 04-IPL-2025-Analytics/
+│   │   └── README.md
 │   ├── assets/
 │   │   ├── customers_cleaned_summary.png
 │   │   ├── ipl_2025_player_dashboard.png
