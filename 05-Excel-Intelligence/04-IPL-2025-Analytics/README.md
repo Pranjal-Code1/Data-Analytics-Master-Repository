@@ -13,4 +13,8 @@ Comprehensive IPL 2025 sports analytics dashboard evaluating match metrics, venu
 
 ## Visual Preview
 
-![IPL 2025 Analytics Preview](../assets/ipl_2025_analytics_preview.png)
+### Team Performance Dashboard
+![IPL 2025 Team Performance Dashboard](../assets/ipl_2025_team_dashboard.png)
+
+### Player Performance Dashboard
+![IPL 2025 Player Performance Dashboard](../assets/ipl_2025_player_dashboard.png)
