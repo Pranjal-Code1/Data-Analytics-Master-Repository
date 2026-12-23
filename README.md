@@ -71,7 +71,7 @@ Data-Analytics-Master-Repository/
 │   └── README.md
 ├── 06-Power-BI-Prodigy/
 ├── 07-Machine-Learning/
-├── 08-Data-Visualization/
+├── 08-Data-Visualization/ 
 │   ├── Matplotlib/
 │   ├── Seaborn/
 │   └── Projects/
