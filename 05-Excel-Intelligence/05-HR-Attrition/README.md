@@ -13,6 +13,10 @@ Workforce analytics dashboard examining employee attrition trends across departm
 - **Interactive Slicers:** Filter dynamically by `Department` and `Hire_Date`.
 - **Visual Breakdown:** Department attrition bar chart, rate metrics horizontal bar chart, gender distribution pie chart, grouped satisfaction bar chart, and performance vs. tenure line chart.
 
+## Actionable Recommendations
+- **Targeted Retention for Marketing & Sales:** Prioritize workload audits and manager check-ins in **Marketing** (13 attritions, 2.33 work-life balance) and **Sales** (12 attritions, 11.9% overtime rate).
+- **Overtime Redistribution:** Cap recurring overtime in high-burnout teams (**Sales**, **Engineering** at 10.6%, and **Customer Success** at 9.5%) through cross-training and balanced sprint planning.
+- **Replicate High-Engagement Practices:** Benchmark team habits from **Operations** (3.14 job involvement, 5.34 avg tenure) and **Customer Success** (3.11 work-life balance) across lower-scoring departments.
+
 ## Visual Preview
 ![HR Attrition Dashboard](../assets/hr_attrition_dashboard.png)
-```
