@@ -1,6 +1,6 @@
-# 03 - Project 1: HR Attrition & Team Performance Case Study
+# 03 - Project 1: Team & Match Performance Case Study
 
-Analysis of workforce demographics, team win/loss performance, and player statistics built using Excel Power Query, Data Modeling, and Pivot Tables.
+Analysis of team win/loss distributions, victory margins, and player statistics built using Excel Power Query, Data Modeling, and Pivot Tables.
 
 ## Key Analytical Insights
 - **Team Performance:** Aggregated total runs scored and win distributions across teams (e.g., Chennai Super Kings leading with 5 wins out of 8 matches, totaling 2,869 runs).
