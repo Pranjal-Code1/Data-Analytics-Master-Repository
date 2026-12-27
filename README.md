@@ -25,6 +25,15 @@ Welcome to my central repository for Data Analytics coursework, hands-on practic
 
 ![Sheryians Data Analytics Progress Certificate](assets/sheryians_data_analytics_certificate.png)
 
+## Featured Projects
+
+| Project | Focus Area | Link |
+| :--- | :--- | :--- |
+| **IPL 2025 Analytics** | Sports KPIs, Data Modeling & Slicers | [View](05-Excel-Intelligence/04-IPL-2025-Analytics/README.md) |
+| **HR Attrition Dashboard** | Workforce Retention, Overtime & Satisfaction | [View](05-Excel-Intelligence/05-HR-Attrition/README.md) |
+| **Zomato EDA Analysis** | Exploratory Data Analysis & Visualization | [View](08-Data-Visualization/Projects/01-zomato-eda-analysis/) |
+
+
 ## 📁 Repository Structure
 
 ```text
