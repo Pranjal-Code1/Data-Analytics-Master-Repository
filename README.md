@@ -20,7 +20,7 @@ Welcome to my central repository for Data Analytics coursework, hands-on practic
 
 ### Complete Data Analytics — Sheryians Coding School
 - **Status:** Progress Certificate (80%+ Course Mastery)
-- **Issued:** November 12, 2026 | **Credential ID:** `59114314328871941d706d0b`
+- **Issued:** December 5, 2026 | **Credential ID:** `5911431433300949ebab6a70`
 - **Core Skills Verified:** Python, Statistics, NumPy, Pandas, SQL, Excel, Power BI, EDA, & Data Visualization
 
 ![Sheryians Data Analytics Progress Certificate](assets/sheryians_data_analytics_certificate.png)
