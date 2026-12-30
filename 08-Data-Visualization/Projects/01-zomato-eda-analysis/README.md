@@ -31,3 +31,10 @@ The raw dataset (`zomato.csv`) is excluded from version control due to file size
 To run the analysis locally:
 1. Download the dataset from [Kaggle Zomato Dataset](https://www.kaggle.com/).
 2. Place `zomato.csv` inside the `data/raw/` directory.
+
+## Key Findings
+- **Dataset Scope:** 9,551 restaurants across multiple countries, with India (Country Code `1`: 8,652 venues) accounting for the vast majority of listings.
+- **Rating Profile:** Average rating of **3.44** among rated venues (`> 0`), with **18.6%** rated **4.0 or higher**.
+- **Pricing Baseline:** Median cost for two is **400.0** (in local dataset currency).
+
+![Rating Distribution](outputs/figures/rating_distribution.png)
