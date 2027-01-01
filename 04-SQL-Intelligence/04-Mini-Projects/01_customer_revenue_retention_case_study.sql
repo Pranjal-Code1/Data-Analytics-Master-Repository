@@ -33,3 +33,46 @@ order_items AS (
     SELECT 8,  500.00 UNION ALL
     SELECT 9,  750.00
 ),
+monthly_customer_revenue AS (
+    SELECT
+        c.customer_id,
+        c.city,
+        c.segment,
+        DATE_TRUNC('month', o.order_date) AS order_month,
+        SUM(oi.revenue) AS monthly_revenue,
+        COUNT(DISTINCT o.order_id) AS order_count
+    FROM customers c
+    INNER JOIN orders o
+        ON c.customer_id = o.customer_id
+    INNER JOIN order_items oi
+        ON o.order_id = oi.order_id
+    WHERE o.status = 'completed'
+    GROUP BY
+        c.customer_id,
+        c.city,
+        c.segment,
+        DATE_TRUNC('month', o.order_date)
+),
+retention_metrics AS (
+    SELECT
+        customer_id,
+        city,
+        segment,
+        order_month,
+        monthly_revenue,
+        order_count,
+        LAG(monthly_revenue) OVER (
+            PARTITION BY customer_id
+            ORDER BY order_month
+        ) AS prev_month_revenue,
+        SUM(monthly_revenue) OVER (
+            PARTITION BY customer_id
+            ORDER BY order_month
+            ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+        ) AS cumulative_customer_revenue,
+        DENSE_RANK() OVER (
+            PARTITION BY order_month
+            ORDER BY monthly_revenue DESC
+        ) AS monthly_revenue_rank
+    FROM monthly_customer_revenue
+)
